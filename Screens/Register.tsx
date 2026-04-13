@@ -35,7 +35,7 @@ export default function Login() {
             <Text style={styles.title}>Pensarium</Text>
             <Text style={styles.subtitle}>Entre no seu aquário de ideias</Text>
 
-            <Text style={styles.text}>Login</Text>
+            <Text style={styles.text}>Cadastro</Text>
 
             <TextInput
                 style={styles.input}
